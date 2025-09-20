@@ -304,8 +304,9 @@ class Game:
                     self.rabbit_visible = False
                     self.state_timer_ms = 0
                     return
-            # Miss → Game Over
-            self.state = STATE_GAME_OVER
+                else:
+                    # Miss → Game Over
+                    self.state = STATE_GAME_OVER
 
         elif self.state == STATE_START:
             if self.btn_start.rect.collidepoint(pos):
